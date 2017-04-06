@@ -7,7 +7,7 @@ DPlex is an inverted index word search application. It's an application that hel
 3. Mobile phone contact search: By simply entering a number, the name of the person attached to the number simple appears. This is done by a reverse search implemented in inverted index.
 ### Document Format
 Files and document to be indexed must be in a JSON format with title and structures as key of the object. The format is given below
-![JSON Format](https://drive.google.com/file/d/0BzgOsKNI_ZPQNW5HVWQ3VEIwZFk/view)
+![JSON Format](https://drive.google.com/a/andela.com/file/d/0BzgOsKNI_ZPQNW5HVWQ3VEIwZFk/view?usp=sharing)
 ### Screenshot of Dplex
 ![Indexed Document](https://drive.google.com/file/d/0BzgOsKNI_ZPQZWVPanlhWnY0ek0/view)
 ![Uploading multiple files](https://drive.google.com/file/d/0BzgOsKNI_ZPQU0hKM1ExSXN6NWs/view)
